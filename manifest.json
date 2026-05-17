@@ -1,0 +1,34 @@
+{
+  "manifest_version": 2,
+  "name": "Firefox Tracker Detector",
+  "version": "1.0",
+  "description": "Detecta vetores de rastreamento e violações de privacidade durante a navegação",
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking",
+    "cookies",
+    "storage",
+    "tabs",
+    "activeTab",
+    "<all_urls>"
+  ],
+  "data_collection_permissions": {
+    "collect_technical_and_interaction_data": false,
+    "collect_personally_identifying_info": false
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_script.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_title": "Firefox Tracker Detector"
+  },
+  "web_accessible_resources": ["injected_script.js"]
+}
