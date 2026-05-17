@@ -1,6 +1,6 @@
 (function() {
   function notificar(api) {
-    window.postMessage({ __privacyMonitor: true, api: api }, "*");
+    window.postMessage({ __trackerDetector: true, api: api }, "*");
   }
 
   // ====== Canvas ======

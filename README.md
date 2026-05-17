@@ -1,4 +1,4 @@
-# Web Privacy Inspector — Extensão Firefox para Detecção de Rastreamento
+# Firefox Tracker Detector — Extensão Firefox para Detecção de Rastreamento
 
 > **Roteiro 4 — Techack**
 
@@ -22,7 +22,7 @@ Extensão WebExtension para Firefox que detecta e apresenta ao usuário os princ
 
 ## 1. Visão geral
 
-O Web Privacy Inspector é uma extensão para Firefox Developer Edition que monitora em tempo real sete vetores de rastreamento durante a navegação web:
+O Firefox Tracker Detector é uma extensão para Firefox Developer Edition que monitora em tempo real sete vetores de rastreamento durante a navegação web:
 
 - **Conexões a domínios de terceira parte** — todos os recursos externos carregados pela página
 - **Tentativas de hijacking** — scripts suspeitos e redirecionamentos não autorizados
@@ -50,7 +50,7 @@ A extensão foi desenvolvida em JavaScript usando a WebExtensions API e segue o 
 3. No menu lateral, clique em **"Este Firefox"**
 4. Clique em **"Carregar extensão temporária..."**
 5. Selecione o arquivo `manifest.json` da pasta do projeto
-6. A extensão aparecerá na lista como "Web Privacy Inspector"
+6. A extensão aparecerá na lista como "Firefox Tracker Detector"
 
 ### Configuração adicional
 
@@ -62,7 +62,7 @@ Para que a extensão funcione corretamente, certifique-se de que a configuraçã
 
 1. Após instalar, navegue para qualquer site
 2. Clique no ícone de quebra-cabeça (🧩) na barra de ferramentas do Firefox
-3. Selecione **"Web Privacy Inspector"** na lista
+3. Selecione **"Firefox Tracker Detector"** na lista
 4. O popup mostrará:
    - **Score** de 0 a 100 com classificação (Excelente, Bom, Ruim, Crítico)
    - **Contadores** de domínios de terceira parte, cookies, supercookies, fingerprinting e storage
@@ -143,7 +143,7 @@ Os dados são enviados ao background via `runtime.sendMessage` em três momentos
 
 ### 5.4 Análise de cookies e supercookies (1 pt)
 
-**Arquivo:** `background.js` — Módulos 3 e 2.1
+**Arquivo:** `background.js` — Módulos 3 e 4
 
 #### Cookies tradicionais
 
@@ -310,4 +310,3 @@ firefox-tracker-detector/
 
 ---
 
-**Desenvolvido para a disciplina Techack — Insper, 2026.**
